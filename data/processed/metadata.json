@@ -1,0 +1,1 @@
+{"numeric_features": ["Temperature (C)", "Apparent Temperature (C)", "Humidity", "Wind Speed (km/h)", "Wind Bearing (degrees)", "Visibility (km)", "Pressure (millibars)"], "categorical_features": ["season"], "window_size": 24, "train_size": 67500, "val_size": 14464, "test_size": 14465}

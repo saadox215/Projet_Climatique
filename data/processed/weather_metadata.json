@@ -1,0 +1,55 @@
+{
+    "dataset_name": "weather_dataset",
+    "description": "Donn\u00e9es m\u00e9t\u00e9o horaires pour la pr\u00e9diction d'\u00e9v\u00e9nements extr\u00eames",
+    "total_rows": 96453,
+    "numeric_features": [
+        "Temperature (C)",
+        "Apparent Temperature (C)",
+        "Humidity",
+        "Wind Speed (km/h)",
+        "Wind Bearing (degrees)",
+        "Visibility (km)",
+        "Pressure (millibars)"
+    ],
+    "categorical_features": [
+        "season",
+        "event_name"
+    ],
+    "target": "event_flag",
+    "window_size": 24,
+    "sequence_length_hours": 24,
+    "train_size": 67500,
+    "val_size": 14464,
+    "test_size": 14465,
+    "normalization": {
+        "method": "StandardScaler",
+        "description": "Toutes les features num\u00e9riques sont centr\u00e9es et r\u00e9duites"
+    },
+    "data_shape_before_sequences": [
+        96453,
+        8
+    ],
+    "data_shape_after_sequences": [
+        "n_sequences",
+        24,
+        8
+    ],
+    "description_features": {
+        "Temperature (C)": "Temp\u00e9rature r\u00e9elle en degr\u00e9 Celsius",
+        "Apparent Temperature (C)": "Temp\u00e9rature ressentie par le corps humain",
+        "Humidity": "Humidit\u00e9 relative (0 \u00e0 1)",
+        "Wind Speed (km/h)": "Vitesse du vent en km/h",
+        "Wind Bearing (degrees)": "Direction du vent en degr\u00e9s (0-360)",
+        "Visibility (km)": "Distance de visibilit\u00e9 en km",
+        "Pressure (millibars)": "Pression atmosph\u00e9rique en millibars",
+        "season": "Saison de l'ann\u00e9e (categorique)",
+        "event_name": "Nom de l'\u00e9v\u00e9nement m\u00e9t\u00e9o",
+        "event_flag": "0 = normal, 1 = \u00e9v\u00e9nement extr\u00eame"
+    },
+    "notes": [
+        "Donn\u00e9es horaires initiales",
+        "Transformation en s\u00e9quences de 24 heures pour les mod\u00e8les LSTM/GRU",
+        "Normalisation appliqu\u00e9e sur les features num\u00e9riques",
+        "Target = event_flag"
+    ]
+}
