@@ -1,0 +1,5 @@
+data/
+*.npy
+node_modules/
+**/node_modules/
+dist/
